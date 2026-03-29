@@ -12,3 +12,6 @@ also if you press letters it will show pressed letters
 
 
 <img width="907" height="332" alt="image" src="https://github.com/user-attachments/assets/4b6271d8-4c6e-46ac-8dd8-3097ba7ef2f8" />
+
+
+If you would like the exe version go to https://github.com/EthanBoston14/Deltarune-music-libary-website/releases/tag/PC
