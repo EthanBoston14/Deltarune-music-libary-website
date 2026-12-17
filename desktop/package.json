@@ -1,0 +1,54 @@
+{
+  "name": "deltarune-music-library-desktop",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Offline Windows desktop wrapper for the DELTARUNE MUSIC LIBRARY website.",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win portable --x64"
+  },
+  "devDependencies": {
+    "electron": "45.8.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.ethanboston14.deltarunemusiclibrary",
+    "productName": "DELTARUNE MUSIC LIBRARY",
+    "asar": false,
+    "directories": {
+      "output": "../dist"
+    },
+    "files": [
+      "main.cjs",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "..",
+        "to": "site",
+        "filter": [
+          "index.html",
+          "*.png",
+          "*.gif",
+          "*.ttf",
+          "music/**/*"
+        ]
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "DELTARUNE-MUSIC-LIBRARY-${version}-Windows-x64-portable.${ext}"
+    },
+    "portable": {
+      "artifactName": "DELTARUNE-MUSIC-LIBRARY-${version}-Windows-x64-portable.${ext}"
+    }
+  }
+}
