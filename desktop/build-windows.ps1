@@ -9,7 +9,7 @@ function Assert-Command($Name) {
 Assert-Command "node"
 Assert-Command "npm"
 
-$nodeMajor = [int]((node -p "process.versions.node.Split('.')[0]"))
+$nodeMajor = [int]((node -p "process.versions.node.split('.')[0]"))
 if ($nodeMajor -lt 20) {
     throw "Node.js 20 or newer is required. Node.js 22 LTS is recommended."
 }
